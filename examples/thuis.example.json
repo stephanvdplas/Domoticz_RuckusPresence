@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"icon":"fa-person-walking", "name":"Person A", "aanwezig":"is weg sinds", "lastUpdate":"01-01-2026 00:00"},
+    {"icon":"fa-home", "name":"Person B", "aanwezig":"is thuis sinds", "lastUpdate":"01-01-2026 00:00"}
+  ]
+}
